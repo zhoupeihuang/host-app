@@ -1,0 +1,9 @@
+[submodule "src/sub-apps/app-user"]
+	path = src/sub-apps/app-user
+	url = ../remotes/app-user
+[submodule "src/sub-apps/app-order"]
+	path = src/sub-apps/app-order
+	url = ../remotes/app-order
+[submodule "src/sub-apps/app-product"]
+	path = src/sub-apps/app-product
+	url = ../remotes/app-product
