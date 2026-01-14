@@ -1,9 +1,9 @@
 [submodule "src/sub-apps/app-user"]
 	path = src/sub-apps/app-user
-	url = ../remotes/app-user
+	url = git@github.com:zhoupeihuang/app-user.git
 [submodule "src/sub-apps/app-order"]
 	path = src/sub-apps/app-order
-	url = ../remotes/app-order
+	url = git@github.com:zhoupeihuang/app-order.git
 [submodule "src/sub-apps/app-product"]
 	path = src/sub-apps/app-product
-	url = ../remotes/app-product
+	url = git@github.com:zhoupeihuang/app-product.git
